@@ -1,0 +1,161 @@
+Testcase ID,Payload variant,Indirect syscalls,ETW blinding,AMSI,Hardware BP hooks,Return address spoofing
+T001,Executable,nee,nee,nee,nee,nee
+T002,Executable,ja,nee,nee,nee,nee
+T003,Executable,nee,ja,nee,nee,nee
+T004,Executable,ja,ja,nee,nee,nee
+T005,Executable,nee,nee,ja,nee,nee
+T006,Executable,ja,nee,ja,nee,nee
+T007,Executable,nee,ja,ja,nee,nee
+T008,Executable,ja,ja,ja,nee,nee
+T009,Executable,nee,nee,nee,ja,nee
+T010,Executable,ja,nee,nee,ja,nee
+T011,Executable,nee,ja,nee,ja,nee
+T012,Executable,ja,ja,nee,ja,nee
+T013,Executable,nee,nee,ja,ja,nee
+T014,Executable,ja,nee,ja,ja,nee
+T015,Executable,nee,ja,ja,ja,nee
+T016,Executable,ja,ja,ja,ja,nee
+T017,Executable,nee,nee,nee,nee,ja
+T018,Executable,ja,nee,nee,nee,ja
+T019,Executable,nee,ja,nee,nee,ja
+T020,Executable,ja,ja,nee,nee,ja
+T021,Executable,nee,nee,ja,nee,ja
+T022,Executable,ja,nee,ja,nee,ja
+T023,Executable,nee,ja,ja,nee,ja
+T024,Executable,ja,ja,ja,nee,ja
+T025,Executable,nee,nee,nee,ja,ja
+T026,Executable,ja,nee,nee,ja,ja
+T027,Executable,nee,ja,nee,ja,ja
+T028,Executable,ja,ja,nee,ja,ja
+T029,Executable,nee,nee,ja,ja,ja
+T030,Executable,ja,nee,ja,ja,ja
+T031,Executable,nee,ja,ja,ja,ja
+T032,Executable,ja,ja,ja,ja,ja
+T033,Service Executable,nee,nee,nee,nee,nee
+T034,Service Executable,ja,nee,nee,nee,nee
+T035,Service Executable,nee,ja,nee,nee,nee
+T036,Service Executable,ja,ja,nee,nee,nee
+T037,Service Executable,nee,nee,ja,nee,nee
+T038,Service Executable,ja,nee,ja,nee,nee
+T039,Service Executable,nee,ja,ja,nee,nee
+T040,Service Executable,ja,ja,ja,nee,nee
+T041,Service Executable,nee,nee,nee,ja,nee
+T042,Service Executable,ja,nee,nee,ja,nee
+T043,Service Executable,nee,ja,nee,ja,nee
+T044,Service Executable,ja,ja,nee,ja,nee
+T045,Service Executable,nee,nee,ja,ja,nee
+T046,Service Executable,ja,nee,ja,ja,nee
+T047,Service Executable,nee,ja,ja,ja,nee
+T048,Service Executable,ja,ja,ja,ja,nee
+T049,Service Executable,nee,nee,nee,nee,ja
+T050,Service Executable,ja,nee,nee,nee,ja
+T051,Service Executable,nee,ja,nee,nee,ja
+T052,Service Executable,ja,ja,nee,nee,ja
+T053,Service Executable,nee,nee,ja,nee,ja
+T054,Service Executable,ja,nee,ja,nee,ja
+T055,Service Executable,nee,ja,ja,nee,ja
+T056,Service Executable,ja,ja,ja,nee,ja
+T057,Service Executable,nee,nee,nee,ja,ja
+T058,Service Executable,ja,nee,nee,ja,ja
+T059,Service Executable,nee,ja,nee,ja,ja
+T060,Service Executable,ja,ja,nee,ja,ja
+T061,Service Executable,nee,nee,ja,ja,ja
+T062,Service Executable,ja,nee,ja,ja,ja
+T063,Service Executable,nee,ja,ja,ja,ja
+T064,Service Executable,ja,ja,ja,ja,ja
+T065,DLL,nee,nee,nee,nee,nee
+T066,DLL,ja,nee,nee,nee,nee
+T067,DLL,nee,ja,nee,nee,nee
+T068,DLL,ja,ja,nee,nee,nee
+T069,DLL,nee,nee,ja,nee,nee
+T070,DLL,ja,nee,ja,nee,nee
+T071,DLL,nee,ja,ja,nee,nee
+T072,DLL,ja,ja,ja,nee,nee
+T073,DLL,nee,nee,nee,ja,nee
+T074,DLL,ja,nee,nee,ja,nee
+T075,DLL,nee,ja,nee,ja,nee
+T076,DLL,ja,ja,nee,ja,nee
+T077,DLL,nee,nee,ja,ja,nee
+T078,DLL,ja,nee,ja,ja,nee
+T079,DLL,nee,ja,ja,ja,nee
+T080,DLL,ja,ja,ja,ja,nee
+T081,DLL,nee,nee,nee,nee,ja
+T082,DLL,ja,nee,nee,nee,ja
+T083,DLL,nee,ja,nee,nee,ja
+T084,DLL,ja,ja,nee,nee,ja
+T085,DLL,nee,nee,ja,nee,ja
+T086,DLL,ja,nee,ja,nee,ja
+T087,DLL,nee,ja,ja,nee,ja
+T088,DLL,ja,ja,ja,nee,ja
+T089,DLL,nee,nee,nee,ja,ja
+T090,DLL,ja,nee,nee,ja,ja
+T091,DLL,nee,ja,nee,ja,ja
+T092,DLL,ja,ja,nee,ja,ja
+T093,DLL,nee,nee,ja,ja,ja
+T094,DLL,ja,nee,ja,ja,ja
+T095,DLL,nee,ja,ja,ja,ja
+T096,DLL,ja,ja,ja,ja,ja
+T097,Shellcode (bin),nee,nee,nee,nee,nee
+T098,Shellcode (bin),ja,nee,nee,nee,nee
+T099,Shellcode (bin),nee,ja,nee,nee,nee
+T100,Shellcode (bin),ja,ja,nee,nee,nee
+T101,Shellcode (bin),nee,nee,ja,nee,nee
+T102,Shellcode (bin),ja,nee,ja,nee,nee
+T103,Shellcode (bin),nee,ja,ja,nee,nee
+T104,Shellcode (bin),ja,ja,ja,nee,nee
+T105,Shellcode (bin),nee,nee,nee,ja,nee
+T106,Shellcode (bin),ja,nee,nee,ja,nee
+T107,Shellcode (bin),nee,ja,nee,ja,nee
+T108,Shellcode (bin),ja,ja,nee,ja,nee
+T109,Shellcode (bin),nee,nee,ja,ja,nee
+T110,Shellcode (bin),ja,nee,ja,ja,nee
+T111,Shellcode (bin),nee,ja,ja,ja,nee
+T112,Shellcode (bin),ja,ja,ja,ja,nee
+T113,Shellcode (bin),nee,nee,nee,nee,ja
+T114,Shellcode (bin),ja,nee,nee,nee,ja
+T115,Shellcode (bin),nee,ja,nee,nee,ja
+T116,Shellcode (bin),ja,ja,nee,nee,ja
+T117,Shellcode (bin),nee,nee,ja,nee,ja
+T118,Shellcode (bin),ja,nee,ja,nee,ja
+T119,Shellcode (bin),nee,ja,ja,nee,ja
+T120,Shellcode (bin),ja,ja,ja,nee,ja
+T121,Shellcode (bin),nee,nee,nee,ja,ja
+T122,Shellcode (bin),ja,nee,nee,ja,ja
+T123,Shellcode (bin),nee,ja,nee,ja,ja
+T124,Shellcode (bin),ja,ja,nee,ja,ja
+T125,Shellcode (bin),nee,nee,ja,ja,ja
+T126,Shellcode (bin),ja,nee,ja,ja,ja
+T127,Shellcode (bin),nee,ja,ja,ja,ja
+T128,Shellcode (bin),ja,ja,ja,ja,ja
+T129,Staged loader,nee,nee,nee,nee,nee
+T130,Staged loader,ja,nee,nee,nee,nee
+T131,Staged loader,nee,ja,nee,nee,nee
+T132,Staged loader,ja,ja,nee,nee,nee
+T133,Staged loader,nee,nee,ja,nee,nee
+T134,Staged loader,ja,nee,ja,nee,nee
+T135,Staged loader,nee,ja,ja,nee,nee
+T136,Staged loader,ja,ja,ja,nee,nee
+T137,Staged loader,nee,nee,nee,ja,nee
+T138,Staged loader,ja,nee,nee,ja,nee
+T139,Staged loader,nee,ja,nee,ja,nee
+T140,Staged loader,ja,ja,nee,ja,nee
+T141,Staged loader,nee,nee,ja,ja,nee
+T142,Staged loader,ja,nee,ja,ja,nee
+T143,Staged loader,nee,ja,ja,ja,nee
+T144,Staged loader,ja,ja,ja,ja,nee
+T145,Staged loader,nee,nee,nee,nee,ja
+T146,Staged loader,ja,nee,nee,nee,ja
+T147,Staged loader,nee,ja,nee,nee,ja
+T148,Staged loader,ja,ja,nee,nee,ja
+T149,Staged loader,nee,nee,ja,nee,ja
+T150,Staged loader,ja,nee,ja,nee,ja
+T151,Staged loader,nee,ja,ja,nee,ja
+T152,Staged loader,ja,ja,ja,nee,ja
+T153,Staged loader,nee,nee,nee,ja,ja
+T154,Staged loader,ja,nee,nee,ja,ja
+T155,Staged loader,nee,ja,nee,ja,ja
+T156,Staged loader,ja,ja,nee,ja,ja
+T157,Staged loader,nee,nee,ja,ja,ja
+T158,Staged loader,ja,nee,ja,ja,ja
+T159,Staged loader,nee,ja,ja,ja,ja
+T160,Staged loader,ja,ja,ja,ja,ja
